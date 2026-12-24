@@ -1,0 +1,34 @@
+{
+  "started": "2026-12-22T21:42:04",
+  "embedder": "hashing-lexical",
+  "semantic_chunking": true,
+  "sources": {
+    "aad-abcde": {
+      "status": "fetch_failed",
+      "http": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.aad.org', port=443): Max retries exceeded with url: /public/diseases/skin-cancer/abcdes-melanoma (Caused by Na",
+      "url": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma"
+    },
+    "nci-skin": {
+      "status": "fetch_failed",
+      "http": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.cancer.gov', port=443): Max retries exceeded with url: /types/skin (Caused by NameResolutionError(\"HTTPSConnec",
+      "url": "https://www.cancer.gov/types/skin"
+    },
+    "ncbi-dermoscopy": {
+      "status": "fetch_failed",
+      "http": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /books/NBK537131/ (Caused by NameResolutionError(",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537131/"
+    },
+    "pmc-query:dermoscopy melanoma": {
+      "status": "fetch_failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?tool=DermaVisionAI&db=pmc&term=%28derm"
+    }
+  },
+  "finished": "2026-12-22T21:42:22",
+  "totals": {
+    "chunks": 0,
+    "sources_in_index": 0
+  }
+}

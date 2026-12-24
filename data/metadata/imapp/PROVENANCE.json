@@ -1,0 +1,52 @@
+{
+  "repo": "https://github.com/sfu-mial/IMAplusplus",
+  "commit": "9b20f490e5ac690459fbc4ff2c5060d85acff3be",
+  "files": {
+    "imapp/IMAplusplus_seg_metadata.csv": {
+      "source": "https://github.com/sfu-mial/IMAplusplus/blob/9b20f490e5ac690459fbc4ff2c5060d85acff3be/output/metadata/IMAplusplus_seg_metadata.csv",
+      "sha256": "e8cfb2f6d9366ab5b06a61883a97798af2a61ef2a714d228674bf40b0ff5c9d0",
+      "bytes": 3150634,
+      "retrieved_at": "2026-12-22T11:23:08"
+    },
+    "imapp/IMAplusplus_img_metadata.csv": {
+      "source": "https://github.com/sfu-mial/IMAplusplus/blob/9b20f490e5ac690459fbc4ff2c5060d85acff3be/output/metadata/IMAplusplus_img_metadata.csv",
+      "sha256": "5ebc23efdd91de68cc6df6e04365023f2318de574cc23b585ea64b5a800c6942",
+      "bytes": 2925294,
+      "retrieved_at": "2026-12-22T11:23:08"
+    },
+    "imapp/IMAplusplus_multiannotator_subset_seg_metadata.csv": {
+      "source": "https://github.com/sfu-mial/IMAplusplus/blob/9b20f490e5ac690459fbc4ff2c5060d85acff3be/output/metadata/IMAplusplus_multiannotator_subset_seg_metadata.csv",
+      "sha256": "033a3dae5b4c09014b2b4b795b88f202d0e0d56c9fc9fc5560401c9c969903ce",
+      "bytes": 1264684,
+      "retrieved_at": "2026-12-22T11:23:09"
+    },
+    "imapp/IMAplusplus_seg_metadata_qa_results.csv": {
+      "source": "https://github.com/sfu-mial/IMAplusplus/blob/9b20f490e5ac690459fbc4ff2c5060d85acff3be/output/metadata/IMAplusplus_seg_metadata_qa_results.csv",
+      "sha256": "c12460ce7745d3b273176d4da200291dc0ae8cfefb8be6438fedd7f787821878",
+      "bytes": 117109,
+      "retrieved_at": "2026-12-22T11:23:09"
+    },
+    "imapp/ISIC_ids.txt": {
+      "source": "https://github.com/sfu-mial/IMAplusplus/blob/9b20f490e5ac690459fbc4ff2c5060d85acff3be/output/metadata/ISIC_ids.txt",
+      "sha256": "6beec9ad00e433f4fd7138d60474cbd891d11f1ad973f4d21fd82c1cbf308da5",
+      "bytes": 194571,
+      "retrieved_at": "2026-12-22T11:23:09"
+    },
+    "imapp/IMAplusplus_multiannotator_subset_IAA_metrics_summary.csv": {
+      "source": "https://github.com/sfu-mial/IMAplusplus/blob/9b20f490e5ac690459fbc4ff2c5060d85acff3be/output/metrics/IMAplusplus_multiannotator_subset_IAA_metrics_summary.csv",
+      "sha256": "b24c7c37a9cea0208cdb4477aaaed0d6d924ad6c21f4860e79d59ecc7e52906f",
+      "bytes": 1033,
+      "retrieved_at": "2026-12-22T11:23:09"
+    },
+    "ham10000/official_image_ids.txt": {
+      "source": "https://github.com/sfu-mial/IMAplusplus/blob/9b20f490e5ac690459fbc4ff2c5060d85acff3be/dataset_analysis/data_files/HAM10000/segs.txt",
+      "sha256": "91c47ecbe509fb3386c25d27d5685ad62fe08711b8fc90b50d3435f3d605f097",
+      "bytes": 130194,
+      "retrieved_at": "2026-12-22T11:23:10",
+      "note": "List of HAM10000 ISIC ids published in the IMA++ repository (dataset_analysis/data_files/HAM10000/segs.txt). Used only to check HAM10000 completeness; it carries no labels."
+    }
+  },
+  "notes": {
+    "license": "Repository code: Apache-2.0. Image files: each ISIC image is governed by the individual copyright_license record in IMAplusplus_img_metadata.csv (CC-0 or CC-BY-NC in this metadata snapshot). Mask files: the IMA++ Zenodo record 14201693 is licensed CC BY-NC-ND 4.0; do not assume model-training, adaptation, derivative-work, or redistribution rights from the repository code license. This project therefore does not auto-download IMA++ masks or enable U-Net. Check the current Zenodo terms and seek permission where needed. Official mask record: https://zenodo.org/records/14201693"
+  }
+}

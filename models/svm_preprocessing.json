@@ -1,0 +1,30 @@
+{
+  "feature_image_size": [
+    128,
+    128
+  ],
+  "colour_space": "RGB (HSV for histograms)",
+  "mask": "classical Otsu + morphology (not U-Net)",
+  "features": [
+    "mean/std RGB",
+    "colour histograms",
+    "GLCM",
+    "HOG",
+    "shape",
+    "gradient magnitude"
+  ],
+  "pipeline": [
+    "VarianceThreshold",
+    "StandardScaler",
+    "SelectKBest(f_classif)",
+    "RBF SVC (class_weight=balanced)"
+  ],
+  "decision_rule": "argmax of predict_proba",
+  "best_params": {
+    "C": 10,
+    "gamma": 0.001,
+    "k": "all"
+  },
+  "seed": 42,
+  "smoke_test": false
+}

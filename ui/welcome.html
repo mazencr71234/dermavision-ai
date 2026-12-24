@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DermaVision AI — Medical Intelligence</title>
+<meta name="description" content="Exploring skin intelligence through medical imaging and artificial intelligence.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23174C4F'/%3E%3Cpath d='M16 7c5 0 9 3.5 9 8.5S21 25 15.5 25 7 21 7 16 11 7 16 7z' fill='none' stroke='%23D98272' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/welcome.css">
+<script>try{var d=document.documentElement,l=localStorage.getItem('derma.lang')||'en';d.lang=l;d.dir=l==='ar'?'rtl':'ltr'}catch(e){}</script>
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+
+<header class="w-nav" id="wNav">
+  <a class="w-brand" href="/" aria-label="DermaVision AI">
+    <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+      <rect width="36" height="36" rx="10" fill="#174C4F" stroke="rgba(214,174,112,.45)" stroke-width="1.2"/>
+      <path d="M7 22.5c4.2-2.6 7.8-2.6 11 0s6.8 2.6 11 0" stroke="#2D7775" stroke-width="2" stroke-linecap="round"/>
+      <path d="M7 17.5c4.2-2.6 7.8-2.6 11 0s6.8 2.6 11 0" stroke="#D6AE70" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M18 6.8c4.9 0 8.8 3.6 8.8 8.3 0 5-4 9-9.1 9s-8.5-3.8-8.5-8.6 3.9-8.7 8.8-8.7z" stroke="#D98272" stroke-width="1.9"/>
+      <circle cx="18" cy="15.2" r="2.1" fill="#D6AE70"/>
+    </svg>
+    <span><b>Derma<em>Vision</em> AI</b><small data-w="brand_sub">Medical Intelligence</small></span>
+  </a>
+  <nav class="w-links" aria-label="Primary">
+    <a href="#vision" data-w="nav_vision">The Vision</a>
+    <a href="#process" data-w="nav_process">The Process</a>
+    <a href="#intelligence" data-w="nav_intel">The Intelligence</a>
+  </nav>
+  <div class="w-actions">
+    <div class="w-lang" role="group" aria-label="Language">
+      <button type="button" data-l="en">EN</button>
+      <button type="button" data-l="ar">عربي</button>
+    </div>
+    <a class="w-nav-cta" href="/app" data-w="nav_launch">Launch Platform</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div>
+      <div class="eyebrow"><span class="dot"></span><span data-w="hero_eyebrow">DermaVision AI · Medical Intelligence</span></div>
+      <h1>
+        <b data-w="hero_h1" style="font-weight:800">A Deeper Perspective on Skin.</b>
+        <span data-w="hero_h1_sub">Beyond What the Eye Can See.</span>
+      </h1>
+      <p class="hero-sub" data-w="hero_body">Exploring skin intelligence through medical imaging and artificial intelligence.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="/app">
+          <span data-w="hero_cta">Explore Platform</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="btn-link" href="#vision" data-w="hero_secondary">Read the Vision</a>
+      </div>
+      <div class="hero-meta">
+        <div><small data-w="meta_classes_k">Lesion Classes</small><b data-w="meta_classes_v">7 Clinical Taxa</b></div>
+        <div><small data-w="meta_models_k">Architecture</small><b data-w="meta_models_v">EffNetB0 · SVM · U-Net</b></div>
+        <div><small data-w="meta_lang_k">Bilingual Interface</small><b data-w="meta_lang_v">English &amp; العربية</b></div>
+      </div>
+    </div>
+
+    <div class="specimen-stage" id="specimenStage" aria-hidden="true">
+      <div class="specimen-glow"></div>
+      <div class="reticle"></div>
+      <div class="specimen-stack" id="specimenStack">
+        <div class="skin-layer l-4"></div>
+        <div class="skin-layer l-3"></div>
+        <div class="skin-layer l-2">
+          <svg class="lesion-contour" viewBox="0 0 320 260" fill="none">
+            <path d="M168 48c44 4 74 34 76 78s-30 82-78 86-88-32-90-76 48-92 92-88z" stroke="rgba(217,130,114,.85)" stroke-width="2.4"/>
+            <path d="M166 68c32 3 52 24 54 56s-22 58-56 60-60-22-62-54 32-65 64-62z" stroke="rgba(214,174,112,.7)" stroke-width="1.6" stroke-dasharray="6 5"/>
+          </svg>
+          <span class="layer-label">DERMIS · SEGMENTATION</span>
+        </div>
+        <div class="skin-layer l-1">
+          <svg class="lesion-contour" viewBox="0 0 320 260" fill="none">
+            <path d="M40 130h240M160 20v220" stroke="rgba(246,247,244,.16)" stroke-width="1"/>
+            <circle cx="164" cy="126" r="5" fill="#D98272"/>
+          </svg>
+          <span class="layer-label">EPIDERMIS · OPTICAL</span>
+        </div>
+        <div class="scan-beam"></div>
+      </div>
+      <div class="specimen-caption">
+        <span><i style="background:#D6AE70"></i><em style="font-style:normal" data-w="cap_epidermis">Epidermis</em></span>
+        <span><i style="background:#D98272"></i><em style="font-style:normal" data-w="cap_contour">Lesion Boundary</em></span>
+        <span><i style="background:#2D7775"></i><em style="font-style:normal" data-w="cap_scan">AI Scan Plane</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 — THE VISION -->
+  <section class="ed-section reveal" id="vision">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <span class="sec-label" data-w="s1_label">The Vision</span>
+    </div>
+    <div class="vision-grid">
+      <div>
+        <h2 class="ed-h2" style="margin-bottom:24px" data-w="s1_title">Precision imaging meets disciplined scientific clarity.</h2>
+        <p class="vision-lead" data-w="s1_lead">DermaVision AI is built as a research and educational platform connecting classical medical image processing with modern deep learning for dermoscopic skin-lesion analysis.</p>
+        <p class="vision-body" data-w="s1_body">Every visual layer — from noise suppression and contrast enhancement to morphological structure, lesion boundary segmentation, and multi-model classification — is made transparent and inspectable. Designed to illuminate how artificial intelligence interprets skin patterns while respecting clinical boundaries.</p>
+      </div>
+      <div class="class-strip">
+        <div class="class-row"><code>AKIEC</code><span data-w="c_akiec">Actinic keratoses &amp; intraepithelial carcinoma</span></div>
+        <div class="class-row"><code>BCC</code><span data-w="c_bcc">Basal cell carcinoma</span></div>
+        <div class="class-row"><code>BKL</code><span data-w="c_bkl">Benign keratosis-like lesions</span></div>
+        <div class="class-row"><code>DF</code><span data-w="c_df">Dermatofibroma</span></div>
+        <div class="class-row"><code>MEL</code><span data-w="c_mel">Melanoma</span></div>
+        <div class="class-row"><code>NV</code><span data-w="c_nv">Melanocytic nevi</span></div>
+        <div class="class-row"><code>VASC</code><span data-w="c_vasc">Vascular lesions</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 — THE PROCESS -->
+  <section class="ed-section reveal" id="process">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <span class="sec-label" data-w="s2_label">The Process</span>
+    </div>
+    <h2 class="ed-h2" style="margin-bottom:44px;max-width:22ch" data-w="s2_title">Six transparent stages from dermoscopy to insight.</h2>
+    <div class="process-rail">
+      <article class="proc-item"><span class="proc-idx">01</span><h3 class="proc-title" data-w="p1_t">Image Input</h3><p class="proc-desc" data-w="p1_d">Automated validation verifies format, integrity, resolution, sharpness, brightness, and contrast while always preserving the original image.</p></article>
+      <article class="proc-item"><span class="proc-idx">02</span><h3 class="proc-title" data-w="p2_t">Preprocessing</h3><p class="proc-desc" data-w="p2_d">Targeted color-preserving resizing, grayscale analysis, salt-and-pepper noise simulation, and median and Gaussian filtering.</p></article>
+      <article class="proc-item"><span class="proc-idx">03</span><h3 class="proc-title" data-w="p3_t">Morphology</h3><p class="proc-desc" data-w="p3_d">Otsu thresholding, opening, closing, region filling, connected-component labeling, and boundary extraction for structural clarity.</p></article>
+      <article class="proc-item"><span class="proc-idx">04</span><h3 class="proc-title" data-w="p4_t">Feature Extraction</h3><p class="proc-desc" data-w="p4_d">Edges (Roberts, Sobel, Prewitt, Canny), corners (Harris), keypoints (SIFT, SURF-style), GLCM texture, HOG, color histograms, and shape descriptors.</p></article>
+      <article class="proc-item"><span class="proc-idx">05</span><h3 class="proc-title" data-w="p5_t">Segmentation</h3><p class="proc-desc" data-w="p5_d">U-Net delineates the lesion contour with hole filling and largest-component postprocessing, visualised as both mask and clinical overlay.</p></article>
+      <article class="proc-item"><span class="proc-idx">06</span><h3 class="proc-title" data-w="p6_t">Classification</h3><p class="proc-desc" data-w="p6_d">Parallel inference from EfficientNetB0 and RBF-SVM across all seven HAM10000 lesion classes with full score distributions.</p></article>
+    </div>
+  </section>
+
+  <!-- 03 — THE INTELLIGENCE -->
+  <section class="ed-section reveal" id="intelligence">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <span class="sec-label" data-w="s3_label">The Intelligence</span>
+    </div>
+    <h2 class="ed-h2" style="margin-bottom:44px;max-width:22ch" data-w="s3_title">Complementary models guided by scientific evidence.</h2>
+    <div class="intel-grid">
+      <article class="intel-feature">
+        <div>
+          <span class="intel-tag"><span class="status-dot" id="dotEff"></span><span data-w="i_eff_tag">Deep Learning · Primary Classifier</span></span>
+          <h3 style="margin-top:20px" data-w="i_eff_title">EfficientNetB0</h3>
+          <p style="margin-top:12px" data-w="i_eff_desc">Transfer-learned convolutional architecture operating on full RGB dermoscopic images to capture subtle pigmentation networks and asymmetric visual cues across all seven classes.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;font-size:.82rem;color:var(--gold)">
+          <span>224 × 224 RGB</span><span>·</span><span>HAM10000 · 7 Classes</span>
+        </div>
+      </article>
+      <div class="intel-stack">
+        <article class="intel-item">
+          <h4><span data-w="i_svm_title">SVM Baseline</span><span class="status-dot" id="dotSvm"></span></h4>
+          <p data-w="i_svm_desc">Calibrated RBF Support Vector Machine trained on handcrafted color, GLCM texture, HOG, and classical morphological shape descriptors.</p>
+        </article>
+        <article class="intel-item">
+          <h4><span data-w="i_unet_title">U-Net Segmentation</span><span class="status-dot" id="dotUnet"></span></h4>
+          <p data-w="i_unet_desc">Encoder–decoder architecture with skip connections producing high-resolution lesion masks and area-fraction measurements.</p>
+        </article>
+        <article class="intel-item">
+          <h4><span data-w="i_rag_title">Evidence-Grounded Assistant</span><span class="status-dot" id="dotRag"></span></h4>
+          <p data-w="i_rag_desc">Multilingual semantic retrieval over curated peer-reviewed dermatology literature via FAISS — answering concisely in Arabic and English without external API keys.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 — ENTER THE PLATFORM -->
+  <section class="ed-section reveal" id="enter">
+    <div class="cta-band">
+      <div class="sec-head" style="justify-content:center;margin-bottom:18px">
+        <span class="sec-num">04</span>
+        <span class="sec-label" data-w="s4_label">Enter the Platform</span>
+      </div>
+      <h2 data-w="s4_title">Begin Exploring DermaVision AI.</h2>
+      <p data-w="s4_body">Launch the full interactive workspace to analyse dermoscopic images, inspect every processing stage, review real metrics, and ask evidence-grounded questions.</p>
+      <a class="btn-primary" href="/app">
+        <span data-w="s4_cta">Explore Platform</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="w-foot">
+  <span>DermaVision AI</span>
+  <span data-w="foot_note">Research and educational prototype. Not a medical device and not a diagnosis.</span>
+</footer>
+
+<script src="/js/welcome.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "started": "2026-12-23T22:58:38+0000",
+  "embedder": "hashing-lexical",
+  "multilingual": false,
+  "semantic_chunking": true,
+  "sources": {
+    "aad-abcde": {
+      "status": "skipped_license_policy",
+      "url": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma",
+      "title": "ABCDEs of melanoma",
+      "publisher": "American Academy of Dermatology",
+      "license_policy": "metadata_only",
+      "reason": "Source terms do not permit copying/republication into a derivative knowledge-base corpus without permission."
+    },
+    "nci-skin": {
+      "status": "fetch_failed",
+      "http": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.cancer.gov', port=443): Max retries exceeded with url: /types/skin (Caused by NameResolutionError(\"HTTPSConnec",
+      "url": "https://www.cancer.gov/types/skin"
+    },
+    "ncbi-dermoscopy": {
+      "status": "fetch_failed",
+      "http": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /books/NBK537131/ (Caused by NameResolutionError(",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537131/"
+    },
+    "ncbi-dysplastic-nevi": {
+      "status": "fetch_failed",
+      "http": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /books/NBK482210/ (Caused by NameResolutionError(",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482210/"
+    },
+    "nci-melanoma-pdq": {
+      "status": "fetch_failed",
+      "http": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.cancer.gov', port=443): Max retries exceeded with url: /types/skin/patient/melanoma-treatment-pdq (Caused by N",
+      "url": "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq"
+    },
+    "nci-skin-pdq": {
+      "status": "fetch_failed",
+      "http": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.cancer.gov', port=443): Max retries exceeded with url: /types/skin/patient/skin-treatment-pdq (Caused by NameR",
+      "url": "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq"
+    },
+    "pmc-query:dermoscopy melanoma diagnosis": {
+      "status": "fetch_failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?tool=DermaVisionAI&db=pmc&term=%28dermoscopy+melanoma+diagnosis%29+AND+%22open+access%22%5Bfilter%5D&retmax=1&retmode="
+    },
+    "pmc-query:dermoscopy basal cell carcinoma": {
+      "status": "fetch_failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?tool=DermaVisionAI&db=pmc&term=%28dermoscopy+basal+cell+carcinoma%29+AND+%22open+access%22%5Bfilter%5D&retmax=1&retmod"
+    },
+    "pmc-query:dermoscopy actinic keratosis": {
+      "status": "fetch_failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?tool=DermaVisionAI&db=pmc&term=%28dermoscopy+actinic+keratosis%29+AND+%22open+access%22%5Bfilter%5D&retmax=1&retmode=j"
+    },
+    "pmc-query:dermoscopy seborrheic keratosis benign keratosis": {
+      "status": "fetch_failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?tool=DermaVisionAI&db=pmc&term=%28dermoscopy+seborrheic+keratosis+benign+keratosis%29+AND+%22open+access%22%5Bfilter%5"
+    },
+    "pmc-query:dermoscopy melanocytic nevi": {
+      "status": "fetch_failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?tool=DermaVisionAI&db=pmc&term=%28dermoscopy+melanocytic+nevi%29+AND+%22open+access%22%5Bfilter%5D&retmax=1&retmode=js"
+    },
+    "pmc-query:dermoscopy dermatofibroma": {
+      "status": "fetch_failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?tool=DermaVisionAI&db=pmc&term=%28dermoscopy+dermatofibroma%29+AND+%22open+access%22%5Bfilter%5D&retmax=1&retmode=json"
+    },
+    "pmc-query:dermoscopy vascular skin lesions": {
+      "status": "fetch_failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?tool=DermaVisionAI&db=pmc&term=%28dermoscopy+vascular+skin+lesions%29+AND+%22open+access%22%5Bfilter%5D&retmax=1&retmo"
+    }
+  },
+  "notes": [
+    "Only documents successfully fetched or read locally are added. No source is assumed available from its URL alone."
+  ],
+  "finished": "2026-12-23T22:59:08+0000",
+  "totals": {
+    "chunks": 0,
+    "sources_in_index": 0,
+    "ingested_documents_this_run": 0,
+    "fetch_failures": 12,
+    "insufficient_text": 0,
+    "skipped_license_review": 1
+  }
+}

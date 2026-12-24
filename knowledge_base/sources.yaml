@@ -1,0 +1,58 @@
+sources:
+- id: aad-abcde
+  title: ABCDEs of melanoma
+  publisher: American Academy of Dermatology
+  url: https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma
+  type: html
+  ingest_policy: metadata_only
+  policy_note: AAD Terms of Use restrict reproduction/republication without permission;
+    retain URL/citation only.
+- id: nci-skin
+  title: Skin cancer (PDQ) overview
+  publisher: National Cancer Institute
+  url: https://www.cancer.gov/types/skin
+  type: html
+  ingest_policy: nci_text_reuse
+  policy_note: NCI text reuse policy permits reuse of text unless otherwise indicated;
+    attribute NCI; exclude graphics and third-party material.
+- id: ncbi-dermoscopy
+  title: Dermoscopy reference (NCBI Bookshelf NBK537131)
+  publisher: NCBI Bookshelf
+  url: https://www.ncbi.nlm.nih.gov/books/NBK537131/
+  type: html
+  ingest_policy: require_explicit_adaptation_license
+  policy_note: Bookshelf rights differ per publication; ingest only when the page
+    declares a license permitting derivative text chunks.
+- id: ncbi-dysplastic-nevi
+  title: Dysplastic Nevi (StatPearls)
+  publisher: NCBI Bookshelf
+  url: https://www.ncbi.nlm.nih.gov/books/NBK482210/
+  type: html
+  ingest_policy: require_explicit_adaptation_license
+  policy_note: Bookshelf rights differ per publication; ingest only when the page
+    declares a license permitting derivative text chunks.
+- id: nci-melanoma-pdq
+  title: Melanoma Treatment (PDQ) - patient version
+  publisher: National Cancer Institute
+  url: https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq
+  type: html
+  ingest_policy: nci_text_reuse
+  policy_note: NCI text reuse policy permits reuse of text unless otherwise indicated;
+    attribute NCI; exclude graphics and third-party material.
+- id: nci-skin-pdq
+  title: Skin Cancer Treatment (PDQ) - patient version
+  publisher: National Cancer Institute
+  url: https://www.cancer.gov/types/skin/patient/skin-treatment-pdq
+  type: html
+  ingest_policy: nci_text_reuse
+  policy_note: NCI text reuse policy permits reuse of text unless otherwise indicated;
+    attribute NCI; exclude graphics and third-party material.
+pmc_queries:
+- dermoscopy melanoma diagnosis
+- dermoscopy basal cell carcinoma
+- dermoscopy actinic keratosis
+- dermoscopy seborrheic keratosis benign keratosis
+- dermoscopy melanocytic nevi
+- dermoscopy dermatofibroma
+- dermoscopy vascular skin lesions
+pmc_max_per_query: 6

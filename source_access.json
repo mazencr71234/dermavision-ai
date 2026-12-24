@@ -1,0 +1,101 @@
+{
+  "probed_at": "2026-12-22T21:49:20",
+  "results": {
+    "HAM10000 – Harvard Dataverse API": {
+      "group": "datasets",
+      "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/DBW86T",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='dataverse.harvard.edu', port=443): Max retries exceeded with url: /api/datasets/:persistentId/?persistentId=doi:10"
+    },
+    "HAM10000 – Kaggle": {
+      "group": "datasets",
+      "url": "https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.kaggle.com', port=443): Max retries exceeded with url: /datasets/kmader/skin-cancer-mnist-ham10000 (Caused by "
+    },
+    "IMA++ – Zenodo API": {
+      "group": "datasets",
+      "url": "https://zenodo.org/api/records/14201693",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='zenodo.org', port=443): Max retries exceeded with url: /api/records/14201693 (Caused by NameResolutionError(\"HTTPS"
+    },
+    "IMA++ – GitHub repo (metadata)": {
+      "group": "datasets",
+      "url": "https://github.com/sfu-mial/IMAplusplus",
+      "reachable": true,
+      "http": 200,
+      "content_type": "text/html; charset=utf-8",
+      "seconds": 0.63
+    },
+    "ISIC Archive API": {
+      "group": "datasets",
+      "url": "https://api.isic-archive.com/api/v2/images/?limit=1",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='api.isic-archive.com', port=443): Max retries exceeded with url: /api/v2/images/?limit=1 (Caused by NameResolution"
+    },
+    "ISIC Challenge data": {
+      "group": "datasets",
+      "url": "https://challenge.isic-archive.com/data/",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='challenge.isic-archive.com', port=443): Max retries exceeded with url: /data/ (Caused by NameResolutionError(\"HTTP"
+    },
+    "NCBI E-utilities (PMC)": {
+      "group": "rag",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=dermoscopy&retmax=1&retmode=json",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?db=pmc&term=dermos"
+    },
+    "PubMed Central site": {
+      "group": "rag",
+      "url": "https://pmc.ncbi.nlm.nih.gov/",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='pmc.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection"
+    },
+    "NCBI Bookshelf NBK537131": {
+      "group": "rag",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537131/",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /books/NBK537131/ (Caused by NameResolutionError("
+    },
+    "AAD – ABCDEs of melanoma": {
+      "group": "rag",
+      "url": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.aad.org', port=443): Max retries exceeded with url: /public/diseases/skin-cancer/abcdes-melanoma (Caused by Na"
+    },
+    "NCI – Skin cancer": {
+      "group": "rag",
+      "url": "https://www.cancer.gov/types/skin",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.cancer.gov', port=443): Max retries exceeded with url: /types/skin (Caused by NameResolutionError(\"HTTPSConnec"
+    },
+    "Hugging Face (embedding model)": {
+      "group": "rag",
+      "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/main/config.json",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/paraphrase-multilingual-MiniLM-L"
+    },
+    "PyTorch (ImageNet weights)": {
+      "group": "rag",
+      "url": "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth",
+      "reachable": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='download.pytorch.org', port=443): Max retries exceeded with url: /models/efficientnet_b0_rwightman-7f5810bc.pth (C"
+    },
+    "PyPI": {
+      "group": "tooling",
+      "url": "https://pypi.org/simple/numpy/",
+      "reachable": true,
+      "http": 200,
+      "content_type": "text/html",
+      "seconds": 0.08
+    },
+    "GitHub raw": {
+      "group": "tooling",
+      "url": "https://raw.githubusercontent.com/sfu-mial/IMAplusplus/main/README.md",
+      "reachable": true,
+      "http": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "seconds": 0.24
+    }
+  }
+}

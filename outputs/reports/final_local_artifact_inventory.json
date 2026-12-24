@@ -1,0 +1,12 @@
+{
+  "models": [],
+  "raw_skin_image_files": 0,
+  "rag_index_files": [],
+  "rag_chunks": 0,
+  "imapp_metadata_image_rows": 14967,
+  "imapp_metadata_mask_rows": 22472,
+  "imapp_images_binary_present": 0,
+  "imapp_masks_binary_present": 0,
+  "ham10000_validation_report_exists": false,
+  "db_license_note": "IMA++ masks: CC BY-NC-ND 4.0 (https://zenodo.org/records/14201693); model training/adaptation and redistribution are not assumed permitted. Original ISIC image licences vary per image and are recorded in IMAplusplus_img_metadata.csv."
+}

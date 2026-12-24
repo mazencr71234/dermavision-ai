@@ -1,0 +1,12 @@
+{
+ "name": "derma-ui-tests",
+ "private": true,
+ "description": "jsdom smoke test (always) + real-browser audit (optional)",
+ "dependencies": {
+  "jsdom": "^25.0.0"
+ },
+ "optionalDependencies": {
+  "puppeteer-core": "^24.0.0",
+  "@sparticuz/chromium": "^140.0.0"
+ }
+}

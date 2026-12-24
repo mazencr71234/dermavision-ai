@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/processed/
+data/masks/
+outputs/sessions/
+*.zip
+.ipynb_checkpoints/
+tests/ui/node_modules/
+data/derma.db

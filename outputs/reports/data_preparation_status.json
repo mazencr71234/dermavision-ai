@@ -1,0 +1,72 @@
+{
+  "started": "2026-12-22T11:25:44",
+  "steps": {
+    "metadata": {
+      "state": "ok",
+      "exit": 0,
+      "tail": [
+        "provenance written: /mnt/user-data/outputs/DermaVision-AI/data/metadata/imapp/PROVENANCE.json",
+        "{'imapp/IMAplusplus_seg_metadata.csv': 3150634, 'imapp/IMAplusplus_img_metadata.csv': 2925294, 'imapp/IMAplusplus_multiannotator_subset_seg_metadata.csv': 1264684, 'imapp/IMAplusplus_seg_metadata_qa_results.csv': 117109, 'imapp/ISIC_ids.txt': 194571, 'imapp/IMAplusplus_multiannotator_subset_IAA_metrics_summary.csv': 1033, 'ham10000/official_image_ids.txt': 130194}"
+      ]
+    },
+    "ham10000": {
+      "state": "failed",
+      "exit": 1,
+      "tail": [
+        "  File \"/usr/local/lib/python3.12/dist-packages/requests/adapters.py\", line 729, in send",
+        "    raise ConnectionError(e, request=request)",
+        "requests.exceptions.ConnectionError: HTTPSConnectionPool(host='dataverse.harvard.edu', port=443): Max retries exceeded with url: /api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2FDBW86T (Caused by NameResolutionError(\"HTTPSConnection(host='dataverse.harvard.edu', port=443): Failed to resolve 'dataverse.harvard.edu' ([Errno -2] Name or service not known)\"))"
+      ]
+    },
+    "imapp-masks": {
+      "state": "failed",
+      "exit": 1,
+      "tail": [
+        "  File \"/usr/local/lib/python3.12/dist-packages/requests/adapters.py\", line 729, in send",
+        "    raise ConnectionError(e, request=request)",
+        "requests.exceptions.ConnectionError: HTTPSConnectionPool(host='zenodo.org', port=443): Max retries exceeded with url: /api/records/14201693 (Caused by NameResolutionError(\"HTTPSConnection(host='zenodo.org', port=443): Failed to resolve 'zenodo.org' ([Errno -2] Name or service not known)\"))"
+      ]
+    },
+    "isic": {
+      "state": "failed",
+      "exit": 1,
+      "tail": [
+        "  File \"/usr/local/lib/python3.12/dist-packages/requests/adapters.py\", line 729, in send",
+        "    raise ConnectionError(e, request=request)",
+        "requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api.isic-archive.com', port=443): Max retries exceeded with url: /api/v2/images/ISIC_0036347 (Caused by NameResolutionError(\"HTTPSConnection(host='api.isic-archive.com', port=443): Failed to resolve 'api.isic-archive.com' ([Errno -2] Name or service not known)\"))"
+      ]
+    },
+    "catalog": {
+      "state": "ok",
+      "tail": [
+        "  \"audit_problems\": []",
+        " }",
+        "}"
+      ]
+    }
+  },
+  "catalog_summary": {
+    "imapp": {
+      "task": "segmentation",
+      "source": "https://doi.org/10.5281/zenodo.14201692 (masks) + ISIC Archive (images); metadata: github.com/sfu-mial/IMAplusplus",
+      "license_note": "Repository code: Apache-2.0. Per-image licences are in IMAplusplus_img_metadata.csv (copyright_license: CC-0 / CC-BY-NC). The masks themselves are distributed on Zenodo (doi:10.5281/zenodo.14201692): read that record's terms before redistributing.",
+      "metadata_loaded_at": "2026-12-22T11:25:59",
+      "images_in_metadata": 14967,
+      "images_on_disk": 0,
+      "masks_in_metadata": 22472,
+      "masks_on_disk": 0,
+      "splits": {
+        "test": 2140,
+        "train": 10691,
+        "val": 2136
+      },
+      "licences": {
+        "CC-0": 14639,
+        "CC-BY-NC": 328
+      },
+      "labels": {},
+      "leakage_free": true,
+      "audit_problems": []
+    }
+  }
+}

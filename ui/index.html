@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DermaVision AI</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23174C4F'/%3E%3Cpath d='M16 7c5 0 9 3.5 9 8.5S21 25 15.5 25 7 21 7 16 11 7 16 7z' fill='none' stroke='%23D98272' stroke-width='2.4'/%3E%3C/svg%3E">
+<!-- Brand fonts are self-hosted in /fonts (see css/app.css) -->
+<link rel="stylesheet" href="/css/app.css?v=2">
+<script>try{var d=document.documentElement,l=localStorage.getItem('derma.lang')||'en',t=localStorage.getItem('derma.theme')||'system';d.lang=l;d.dir=l==='ar'?'rtl':'ltr';d.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#view" data-i18n="skip">Skip to content</a>
+<div class="shell">
+  <aside class="side" id="side">
+    <a class="brand" href="/" aria-label="DermaVision AI">
+      <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2D7775"/><path d="M16 7c5 0 9 3.5 9 8.5S21 25 15.5 25 7 21 7 16 11 7 16 7z" fill="none" stroke="#D98272" stroke-width="2.4"/><path d="M16 4c7 0 12 4.6 12 11.5" fill="none" stroke="#D6AE70" stroke-width="1.6" stroke-dasharray="3 3"/></svg>
+      <span class="brand-text"><b>Derma<i>Vision</i> AI</b><small data-i18n="tagline_short">Skin lesion analysis</small></span>
+    </a>
+    <nav id="nav" aria-label="Main"></nav>
+    <div class="side-foot"><span class="pill pill-gold" data-i18n="research_only">Research prototype</span></div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <button class="icon-btn menu" id="menuBtn" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="top-title" id="pageTitle"></div>
+      <div class="tools">
+        <button class="seg" id="langBtn" aria-label="Language"><span data-l="en">EN</span><span data-l="ar">عربي</span></button>
+        <button class="icon-btn" id="themeBtn" aria-label="Theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.2 5.2l1.8 1.8M17 17l1.8 1.8M18.8 5.2L17 7M7 17l-1.8 1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="banner" id="banner" hidden></div>
+    <main id="view" tabindex="-1"></main>
+    <footer class="foot"><span data-i18n="disclaimer_short"></span></footer>
+  </div>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<script src="/js/i18n.js?v=2"></script>
+<script src="/js/util.js?v=2"></script>
+<script src="/js/charts.js?v=2"></script>
+<script src="/js/pages.js?v=2"></script>
+<script src="/js/app.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "full_project_file_count": 154,
+  "changed_file_count_vs_baseline": 46,
+  "checks": {
+    "main_colab_notebook_present": true,
+    "model_evaluator_present": true,
+    "dataset_license_review_present": true,
+    "ui_matches_prior_working_copy": true,
+    "secrets_and_raw_medical_images_excluded": true
+  },
+  "scope_note": "Includes this verification manifest; excludes session screenshots, raw images/masks, model binaries, .env, local virtual environments and caches."
+}

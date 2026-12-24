@@ -1,0 +1,15 @@
+{
+  "lesion_overlap_train_val": 0,
+  "image_overlap_train_val": 0,
+  "md5_overlap_train_val": 0,
+  "dhash_overlap_train_val": 0,
+  "lesion_overlap_train_test": 0,
+  "image_overlap_train_test": 0,
+  "md5_overlap_train_test": 0,
+  "dhash_overlap_train_test": 0,
+  "lesion_overlap_val_test": 0,
+  "image_overlap_val_test": 0,
+  "md5_overlap_val_test": 0,
+  "dhash_overlap_val_test": 0,
+  "leakage_free": true
+}

@@ -1,0 +1,28 @@
+# HAM10000 Data Quality Report
+
+- **metadata_rows**: 10015 (info) published size is ~10,015
+- **official_ids_total**: 10015 (info) from official_image_ids.txt (IMA++ repository list of HAM10000 ids)
+- **official_ids_missing_from_metadata**: 0 (ok) 
+- **metadata_ids_not_in_official_list**: 0 (ok) 
+- **official_ids_without_image_file**: 0 (ok) 
+- **image_files_found**: 10015 (ok) 
+- **missing_image_files**: 0 (ok) 
+- **unreadable_images**: 0 (ok) 
+- **image_files_without_metadata**: 0 (ok) 
+- **missing_image_id**: 0 (ok) 
+- **missing_dx**: 0 (ok) 
+- **missing_lesion_id**: 0 (ok) 
+- **unknown_labels**: none (ok) 
+- **exact_duplicate_images**: 4 (warning) 
+- **near_duplicate_images_dhash**: 86 (warning) dhash collisions need visual review
+- **lesions_with_multiple_images**: 1956 (info) requires lesion-level splitting
+- **images_per_lesion_max**: 6 (info) 
+- **image_sizes_distinct**: 1 (info) 
+- **class_count_akiec**: 327 (info) 
+- **class_count_bcc**: 514 (info) 
+- **class_count_bkl**: 1099 (info) 
+- **class_count_df**: 115 (info) 
+- **class_count_mel**: 1113 (info) 
+- **class_count_nv**: 6705 (info) 
+- **class_count_vasc**: 142 (info) 
+- **imbalance_ratio_max_over_min**: 58.3 (info) handled with class weights / weighted sampling, never by duplicating data across splits

@@ -1,0 +1,11 @@
+{
+  "embedder": "sbert:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "multilingual": true,
+  "min_score": 0.3,
+  "chunking": "structure+semantic",
+  "n_chunks": 412,
+  "n_sources": 8,
+  "updated_at": "2026-12-24T04:30:56",
+  "dim": 384,
+  "vector_backend": "faiss"
+}
