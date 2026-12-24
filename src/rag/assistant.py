@@ -266,15 +266,8 @@ class RagAssistant:
             if not kb.chunks:
                 info["reason"] = "empty_index"
                 return info
-            # Status checks only local availability; GET /api/status must not
-            # trigger a network download of a sentence-transformer model.
-            try:
-                self._emb = get_embedder(embedder_name, allow_fallback=False, local_files_only=True)
-            except Exception as exc:
-                info["reason"] = "embedding_unavailable"
-                info["detail"] = f"{type(exc).__name__}: {str(exc)[:240]}"
-                info["warnings"] = [*kb.load_warnings, info["detail"]]
-                return info
+            # Lightweight status check: do NOT load the full SentenceTransformer model
+            # into RAM on GET /api/status (it loads lazily on the first POST /api/chat).
             info["available"] = True
             info["assistant_mode"] = "llm" if info["llm_configured"] else "grounded"
         except Exception as exc:

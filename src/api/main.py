@@ -13,6 +13,10 @@ import time
 import uuid
 from pathlib import Path
 
+os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("MKL_NUM_THREADS", "1")
+
 import cv2
 import numpy as np
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
@@ -70,7 +74,22 @@ def _load(kind: str):
 
 
 def models_status() -> dict:
-    out = {k: _load(k)[1] for k in ("svm", "efficientnet", "unet")}
+    """Fast, low-memory readiness check: inspects checkpoints on disk without eagerly loading PyTorch/sklearn into RAM."""
+    files = {"svm": "svm_ham10000.joblib", "efficientnet": "efficientnet_b0_ham10000.pt", "unet": "unet_imapp.pt"}
+    out = {}
+    for k, fname in files.items():
+        if k == "unet" and not S.ENABLE_UNET:
+            out[k] = {"available": False, "reason": "disabled_by_configuration"}
+            continue
+        p = S.MODELS / fname
+        if not p.exists():
+            out[k] = {"available": False, "reason": "not_trained"}
+            continue
+        key = (k, str(p), p.stat().st_mtime)
+        if key in _cache:
+            out[k] = _cache[key][1]
+        else:
+            out[k] = {"available": True, "smoke_test": False, "loaded": False}
     if remote.url():
         out["svm"] = remote.status()
     return out
