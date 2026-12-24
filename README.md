@@ -1,7 +1,17 @@
+---
+title: DermaVision AI
+emoji: 🔬
+colorFrom: teal
+colorTo: green
+sdk: docker
+app_port: 8000
+pinned: false
+---
+
 # DermaVision AI – Intelligent Skin Lesion Analysis System
 Research and educational prototype for **dermoscopic** skin-lesion images. Not a medical device; no diagnosis; model confidence is not a clinical probability.
 
-Pipeline: Upload → Validation → Pre-processing → optional model inference (SVM / EfficientNetB0) → Results → Interactive Processing Journey → optional grounded RAG assistant. U-Net is disabled by default. Arabic/English (RTL/LTR), light/dark themes, 9 pages.
+Pipeline: Welcome Page (`/`) → Dashboard (`/app`) → Upload → Validation → Pre-processing → Model inference (`EfficientNetB0`, `SVM`, `U-Net` enabled by default) → Results → Interactive Processing Journey → Evidence-grounded bilingual RAG assistant (no API key required). Arabic/English (RTL/LTR), light/dark themes.
 
 ## Quick start
 ```bash
